@@ -1,34 +1,17 @@
-# Scrooge Coin Blockchain
+# ScroogeCoin
 
-Scrooge Coin is a simplified blockchain implementation designed for educational purposes. This project demonstrates the core concepts of blockchain technology, including transactions, blocks, and consensus.
+For [Assignment 1](Assignment1.pdf) in Bitcoin and Cryptocurrency Technologies, I worked on validating transactions against a pool of unspent outputs. `TxHandler.java` checks and applies transactions. `MaxFeeTxHandler.java` explores how fees affect transaction selection.
 
-## Features
+## Run the local harness
 
-- Basic blockchain structure with blocks and hashes
-- Transaction creation and validation
-- Simple consensus mechanism
-- Command-line interface for interaction
-
-## Getting Started
-
-### Prerequisites
-
-- Java (JDK 8 or higher)
-
-### Installation
+With a JDK installed, run
 
 ```bash
-git clone https://github.com/yourusername/scrooge-coin.git
-cd scrooge-coin
-javac *.java
+git clone https://github.com/Yesy01/Scrooge-coin.git
+cd Scrooge-coin
+mkdir -p build
+javac -d build *.java
+java -cp build TestHarness
 ```
 
-### Usage
-
-```bash
-java TestHarness
-```
-
-## Contributing
-
-Contributions are welcome! Please open issues or submit pull requests.
+The harness prints the accepted transactions and the result of a fee-selection example.
